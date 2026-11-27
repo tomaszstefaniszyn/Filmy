@@ -1907,5 +1907,384 @@
       ],
       "why": "Intensywne sci-fi akcji z mocnymi scenami walki i kosmicznym zagrożeniem – w stylu Na skraju jutra i Matrixa, tempo jak w Mad Maksie."
     }
+  },
+  {
+    "t": "RoboCop",
+    "o": "RoboCop",
+    "g": "Sci-fi · akcja",
+    "y": "1987",
+    "l": "1 h 42 min",
+    "w": "HBO Max, od 19.11.2026",
+    "a": "W pogrążonym w przestępczości Detroit śmiertelnie ranny policjant Alex Murphy zostaje przerobiony na cybernetycznego stróża prawa.",
+    "fw": "6,9",
+    "imdb": "7,6",
+    "rt": "84%",
+    "url": "https://www.filmweb.pl/film/RoboCop-1987-1460",
+    "yt": "IqvRDhW-XVA",
+    "img": "posters/robocop-1987.jpg"
+  },
+  {
+    "t": "Ciche miejsce",
+    "o": "A Quiet Place",
+    "g": "Horror · sci-fi",
+    "y": "2018",
+    "l": "1 h 31 min",
+    "w": "Disney+, Netflix, HBO Max",
+    "a": "Rodzina Abbottów żyje w niemal całkowitej ciszy, bo świat opanowały istoty polujące na każdy dźwięk.",
+    "fw": "6,6",
+    "imdb": "7,5",
+    "rt": "96%",
+    "url": "https://www.filmweb.pl/film/Ciche+miejsce-2018-795912",
+    "yt": "WR7cc5t7tv8",
+    "img": "posters/ciche-miejsce.jpg"
+  },
+  {
+    "t": "Złap mnie, jeśli potrafisz",
+    "o": "Catch Me If You Can",
+    "g": "Kryminał · biograficzny",
+    "y": "2002",
+    "l": "2 h 21 min",
+    "w": "SkyShowtime",
+    "a": "Prawdziwa historia młodego oszusta Franka Abagnale’a, który podszywa się pod pilota, lekarza i prawnika, a agent FBI depcze mu po piętach.",
+    "fw": "7,9",
+    "imdb": "8,1",
+    "rt": "96%",
+    "url": "https://www.filmweb.pl/film/Z%C5%82ap+mnie%2C+je%C5%9Bli+potrafisz-2002-32362",
+    "yt": "71rDQ7z4eFg",
+    "img": "posters/zlap-mnie-jesli-potrafisz.jpg"
+  },
+  {
+    "t": "Ultimatum Bourne'a",
+    "o": "The Bourne Ultimatum",
+    "g": "Akcja · thriller",
+    "y": "2007",
+    "l": "1 h 55 min",
+    "w": "SkyShowtime, Prime Video",
+    "a": "Jason Bourne rusza przez Europę i Maroko do Nowego Jorku, by poznać prawdę o programie, który zrobił z niego zabójcę.",
+    "fw": "7,7",
+    "imdb": "8,0",
+    "rt": "92%",
+    "url": "https://www.filmweb.pl/film/Ultimatum+Bourne%27a-2007-188513",
+    "yt": "ZT2ZxjUjSo0",
+    "img": "posters/ultimatum-bournea.jpg"
+  },
+  {
+    "t": "Park Jurajski",
+    "o": "Jurassic Park",
+    "g": "Przygodowy · sci-fi",
+    "y": "1993",
+    "l": "2 h 7 min",
+    "w": "Prime Video, SkyShowtime",
+    "a": "Grupa naukowców odwiedza wyspiarski park rozrywki z sklonowanymi dinozaurami, zanim zostanie otwarty dla zwiedzających.",
+    "fw": "7,0",
+    "imdb": "8,2",
+    "rt": "91%",
+    "url": "https://www.filmweb.pl/film/Park+Jurajski-1993-1212",
+    "yt": "_jKEqDKpJLw",
+    "img": "posters/park-jurajski.jpg"
+  },
+  {
+    "t": "Gladiator",
+    "o": "Gladiator",
+    "g": "Dramat · historyczny · akcja",
+    "y": "2000",
+    "l": "2 h 35 min",
+    "w": "Prime Video, SkyShowtime",
+    "a": "Zdradzony rzymski generał Maximus trafia do niewoli i jako gladiator walczy na arenie, by dotrzeć do cesarza.",
+    "fw": "8,1",
+    "imdb": "8,5",
+    "rt": "80%",
+    "url": "https://www.filmweb.pl/film/Gladiator-2000-936",
+    "yt": "P5ieIbInFpg",
+    "img": "posters/gladiator.jpg"
+  },
+  {
+    "t": "Szklana pułapka",
+    "o": "Die Hard",
+    "g": "Akcja · thriller",
+    "y": "1988",
+    "l": "2 h 11 min",
+    "w": "Disney+",
+    "a": "Nowojorski policjant John McClane w Wigilię zostaje uwięziony w wieżowcu opanowanym przez terrorystów.",
+    "fw": "7,5",
+    "imdb": "8,2",
+    "rt": "94%",
+    "url": "https://www.filmweb.pl/film/Szklana+pu%C5%82apka-1988-1270",
+    "yt": "QIOX44m8ktc",
+    "img": "posters/szklana-pulapka.jpg"
+  },
+  {
+    "t": "Władca Pierścieni: Drużyna Pierścienia",
+    "o": "The Lord of the Rings: The Fellowship of the Ring",
+    "g": "Fantasy · przygodowy",
+    "y": "2001",
+    "l": "2 h 59 min",
+    "w": "Prime Video, HBO Max",
+    "a": "Hobbit Frodo wyrusza z drużyną towarzyszy, by zniszczyć Jedyny Pierścień, zanim zdobędzie go Sauron.",
+    "fw": "8,0",
+    "imdb": "8,9",
+    "rt": "91%",
+    "url": "https://www.filmweb.pl/film/W%C5%82adca+Pier%C5%9Bcieni%3A+Dru%C5%BCyna+Pier%C5%9Bcienia-2001-1065",
+    "yt": "V75dMMIW2B4",
+    "img": "posters/wladca-pierscieni-druzyna-pierscienia.jpg"
+  },
+  {
+    "t": "Szósty zmysł",
+    "o": "The Sixth Sense",
+    "g": "Thriller · dramat",
+    "y": "1999",
+    "l": "1 h 47 min",
+    "w": "Netflix, Prime Video, Disney+",
+    "a": "Psycholog dziecięcy próbuje pomóc przerażonemu chłopcu, który twierdzi, że widzi zmarłych.",
+    "fw": "7,8",
+    "imdb": "8,2",
+    "rt": "85%",
+    "url": "https://www.filmweb.pl/film/Sz%C3%B3sty+zmys%C5%82-1999-825",
+    "yt": "1WWK9m9FhuQ",
+    "img": "posters/szosty-zmysl.jpg"
+  },
+  {
+    "t": "Przełęcz ocalonych",
+    "o": "Hacksaw Ridge",
+    "g": "Dramat · wojenny · biograficzny",
+    "y": "2016",
+    "l": "2 h 19 min",
+    "w": "Prime Video",
+    "a": "Prawdziwa historia sanitariusza Desmonda Dossa, który odmówił noszenia broni i ratował rannych w bitwie o Okinawę.",
+    "fw": "8,1",
+    "imdb": "8,1",
+    "rt": "84%",
+    "url": "https://www.filmweb.pl/film/Prze%C5%82%C4%99cz+ocalonych-2016-658802",
+    "yt": "S4MPdganoYA",
+    "img": "posters/przelecz-ocalonych.jpg"
+  },
+  {
+    "t": "Raport mniejszości",
+    "o": "Minority Report",
+    "g": "Sci-fi · thriller",
+    "y": "2002",
+    "l": "2 h 25 min",
+    "w": "Netflix",
+    "a": "W 2054 roku policja zatrzymuje morderców, zanim popełnią zbrodnię, aż szef wydziału sam zostaje wskazany jako przyszły zabójca.",
+    "fw": "7,3",
+    "imdb": "7,6",
+    "rt": "89%",
+    "url": "https://www.filmweb.pl/film/Raport+mniejszo%C5%9Bci-2002-7738",
+    "yt": "aGWQYgZZEEQ",
+    "img": "posters/raport-mniejszosci.jpg",
+    "rec": {
+      "based_on": [
+        "Incepcja",
+        "Matrix",
+        "Ex Machina"
+      ],
+      "why": "Inteligentne sci-fi z zagadką i pościgiem: technologia kontra wolna wola, jak w Matriksie i Ex Machinie, z łamigłówką w duchu Incepcji."
+    }
+  },
+  {
+    "t": "Wielka Szóstka",
+    "o": "Big Hero 6",
+    "g": "Animacja · akcja · sci-fi",
+    "y": "2014",
+    "l": "1 h 42 min",
+    "w": "Disney+",
+    "a": "Nastoletni geniusz Hiro i dmuchany robot-opiekun Baymax tworzą drużynę superbohaterów, by rozwikłać tajemnicę w San Fransokyo.",
+    "fw": "7,7",
+    "imdb": "7,8",
+    "rt": "90%",
+    "url": "https://www.filmweb.pl/film/Wielka+Sz%C3%B3stka-2014-685183",
+    "yt": "z3biFxZIJOQ",
+    "img": "posters/wielka-szostka.jpg",
+    "rec": {
+      "based_on": [
+        "Dziki robot",
+        "WALL·E",
+        "Iniemamocni"
+      ],
+      "why": "Wzruszająca animacja o przyjaźni z robotem i drużynie superbohaterów – serce Dzikiego robota i WALL·E plus akcja Iniemamocnych."
+    }
+  },
+  {
+    "t": "Mitchellowie kontra maszyny",
+    "o": "The Mitchells vs. the Machines",
+    "g": "Animacja · komedia · sci-fi",
+    "y": "2021",
+    "l": "1 h 54 min",
+    "w": "Netflix",
+    "a": "Skłócona rodzina Mitchellów wyrusza w podróż samochodem akurat wtedy, gdy roboty przejmują władzę nad światem.",
+    "fw": "7,4",
+    "imdb": "7,6",
+    "rt": "97%",
+    "url": "https://www.filmweb.pl/film/Mitchellowie+kontra+maszyny-2021-849412",
+    "yt": "_ak5dFt8Ar0",
+    "img": "posters/mitchellowie-kontra-maszyny.jpg",
+    "rec": {
+      "based_on": [
+        "Spider-Man Uniwersum",
+        "Dziki robot",
+        "Klaus"
+      ],
+      "why": "Od twórców Spider-Man Uniwersum: szalona, pomysłowa animacja o rodzinie i robotach, z humorem jak w Klausie."
+    }
+  },
+  {
+    "t": "Coś",
+    "o": "The Thing",
+    "g": "Horror · sci-fi",
+    "y": "1982",
+    "l": "1 h 49 min",
+    "w": "SkyShowtime",
+    "a": "Polarnicy na Antarktydzie odkrywają istotę, która potrafi przybrać postać każdego z nich, i nikt nie może już ufać nikomu.",
+    "fw": "7,5",
+    "imdb": "8,2",
+    "rt": "84%",
+    "url": "https://www.filmweb.pl/film/Co%C5%9B-1982-4713",
+    "yt": "5ftmr17M-a4",
+    "img": "posters/cos-1982.jpg",
+    "rec": {
+      "based_on": [
+        "Uciekaj!",
+        "Siedem",
+        "Godzilla Minus One"
+      ],
+      "why": "Klaustrofobiczny sci-fi horror z paranoją i świetnymi efektami praktycznymi – napięcie jak w Uciekaj! i Siedem, potwór jak w Godzilli."
+    }
+  },
+  {
+    "t": "Pewnego razu… w Hollywood",
+    "o": "Once Upon a Time in Hollywood",
+    "g": "Komedia · dramat",
+    "y": "2019",
+    "l": "2 h 42 min",
+    "w": "Netflix, HBO Max",
+    "a": "Gasnący aktor telewizyjny i jego kaskader próbują odnaleźć się w zmieniającym się Hollywood 1969 roku.",
+    "fw": "7,2",
+    "imdb": "7,6",
+    "rt": "86%",
+    "url": "https://www.filmweb.pl/film/Pewnego+razu...+w+Hollywood-2019-804561",
+    "yt": "ELeMaP8EPAA",
+    "img": "posters/pewnego-razu-w-hollywood.jpg",
+    "rec": {
+      "based_on": [
+        "Django",
+        "Podziemny krąg"
+      ],
+      "why": "Tarantino z DiCaprio i Bradem Pittem – ta sama para reżyser i aktor co w Django, a Pitt jak w Podziemnym kręgu."
+    }
+  },
+  {
+    "t": "Zjawa",
+    "o": "The Revenant",
+    "g": "Przygodowy · dramat · western",
+    "y": "2015",
+    "l": "2 h 37 min",
+    "w": "Netflix, Prime Video, HBO Max",
+    "a": "Ciężko ranny traper Hugh Glass, porzucony przez towarzyszy w dziczy, walczy o przetrwanie podczas mroźnej zimy.",
+    "fw": "7,2",
+    "imdb": "8,0",
+    "rt": "78%",
+    "url": "https://www.filmweb.pl/film/Zjawa-2015-586583",
+    "yt": "LoebZZ8K5N0",
+    "img": "posters/zjawa.jpg",
+    "rec": {
+      "based_on": [
+        "Incepcja",
+        "Wyspa tajemnic",
+        "Django"
+      ],
+      "why": "DiCaprio w roli, za którą dostał Oscara – grał w trzech filmach, którym dałeś 9, a surowa walka o przetrwanie przypomina Dunkierkę."
+    }
+  },
+  {
+    "t": "Wilk z Wall Street",
+    "o": "The Wolf of Wall Street",
+    "g": "Biograficzny · komedia · kryminał",
+    "y": "2013",
+    "l": "3 h",
+    "w": "Prime Video",
+    "a": "Prawdziwa historia maklera Jordana Belforta, który dzięki oszustwom zbija fortunę i pogrąża się w ekscesach.",
+    "fw": "7,8",
+    "imdb": "8,2",
+    "rt": "79%",
+    "url": "https://www.filmweb.pl/film/Wilk+z+Wall+Street-2013-426597",
+    "yt": "Hl-NMcczY3M",
+    "img": "posters/wilk-z-wall-street.jpg",
+    "rec": {
+      "based_on": [
+        "Wyspa tajemnic",
+        "Django",
+        "Joker"
+      ],
+      "why": "Scorsese i DiCaprio ponownie po Wyspie tajemnic – brawurowa, mroczna komedia o upadku moralnym, z energią Django."
+    }
+  },
+  {
+    "t": "Grawitacja",
+    "o": "Gravity",
+    "g": "Sci-fi · thriller",
+    "y": "2013",
+    "l": "1 h 31 min",
+    "w": "HBO Max",
+    "a": "Po zniszczeniu wahadłowca dwoje astronautów dryfuje w przestrzeni kosmicznej i walczy o powrót na Ziemię.",
+    "fw": "6,6",
+    "imdb": "7,6",
+    "rt": "96%",
+    "url": "https://www.filmweb.pl/film/Grawitacja-2013-564230",
+    "yt": "rZ-DwAa47lA",
+    "img": "posters/grawitacja.jpg",
+    "rec": {
+      "based_on": [
+        "Interstellar",
+        "Nowy początek",
+        "Dunkierka"
+      ],
+      "why": "Kosmiczny survival z ogromnym napięciem i oscarowymi zdjęciami – jak Interstellar, z rytmem walki o przetrwanie z Dunkierki."
+    }
+  },
+  {
+    "t": "Kapitan Ameryka: Zimowy żołnierz",
+    "o": "Captain America: The Winter Soldier",
+    "g": "Akcja · sci-fi",
+    "y": "2014",
+    "l": "2 h 8 min",
+    "w": "Disney+",
+    "a": "Steve Rogers odkrywa spisek wewnątrz T.A.R.C.Z.Y. i musi zmierzyć się z tajemniczym zabójcą zwanym Zimowym Żołnierzem.",
+    "fw": "7,3",
+    "imdb": "7,7",
+    "rt": "90%",
+    "url": "https://www.filmweb.pl/film/Kapitan+Ameryka%3A+Zimowy+%C5%BBo%C5%82nierz-2014-615202",
+    "yt": "tbayiPxkUMM",
+    "img": "posters/kapitan-ameryka-zimowy-zolnierz.jpg",
+    "rec": {
+      "based_on": [
+        "Avengers: Koniec gry",
+        "Mroczny Rycerz",
+        "Batman - Początek"
+      ],
+      "why": "Najbardziej „thrillerowy” Marvel – spisek i realistyczna akcja jak w Mrocznym Rycerzu, a postacie z Avengers: Koniec gry."
+    }
+  },
+  {
+    "t": "Avatar",
+    "o": "Avatar",
+    "g": "Sci-fi · przygodowy",
+    "y": "2009",
+    "l": "2 h 42 min",
+    "w": "Disney+",
+    "a": "Sparaliżowany żołnierz Jake Sully w ciele awatara poznaje lud Na’vi na księżycu Pandora i staje przed wyborem strony.",
+    "fw": "7,4",
+    "imdb": "7,9",
+    "rt": "81%",
+    "url": "https://www.filmweb.pl/film/Avatar-2009-299113",
+    "yt": "5PSNL1qE6VY",
+    "img": "posters/avatar.jpg",
+    "rec": {
+      "based_on": [
+        "Diuna",
+        "Diuna: Część druga",
+        "Interstellar"
+      ],
+      "why": "Epickie sci-fi o obcym świecie i jego mieszkańcach, w skali i rozmachu podobne do Diuny, z wizualną potęgą Interstellar."
+    }
   }
 ]
