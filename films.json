@@ -2658,4 +2658,381 @@
       "why": "Łamigłówka o podróżach w czasie pełna zwrotów akcji – dla fana zagadek z Incepcji, Na skraju jutra i Interstellar."
     }
   }
+,
+  {
+    "t": "Służące",
+    "o": "The Help",
+    "g": "Dramat",
+    "y": "2011",
+    "l": "2 h 26 min",
+    "w": "Prime Video, od 7.12.2026",
+    "a": "W Missisipi lat 60. młoda dziennikarka namawia czarnoskóre służące do opowiedzenia, jak naprawdę wygląda ich praca w białych domach.",
+    "fw": "8,1",
+    "imdb": "8,1",
+    "rt": "75%",
+    "url": "https://www.filmweb.pl/film/Służące-2011-567127",
+    "yt": "HFMVDlrLdxc",
+    "img": "posters/sluzace.jpg"
+  },
+  {
+    "t": "Titanic",
+    "o": "Titanic",
+    "g": "Melodramat · katastroficzny",
+    "y": "1997",
+    "l": "3 h 14 min",
+    "w": "Prime Video, od 5.12.2026",
+    "a": "Ubogi artysta Jack i arystokratka Rose zakochują się w sobie podczas dziewiczego rejsu słynnego liniowca w 1912 roku.",
+    "fw": "7,3",
+    "imdb": "8,0",
+    "rt": "88%",
+    "url": "https://www.filmweb.pl/film/Titanic-1997-187",
+    "yt": "hCN1Q_Utt7o",
+    "img": "posters/titanic.jpg"
+  },
+  {
+    "t": "Kill Bill 2",
+    "o": "Kill Bill: Vol. 2",
+    "g": "Akcja · thriller",
+    "y": "2004",
+    "l": "2 h 16 min",
+    "w": "Prime Video, od 4.12.2026",
+    "a": "Panna Młoda kontynuuje krwawą zemstę i zbliża się do ostatniego celu na swojej liście – samego Billa.",
+    "fw": "7,4",
+    "imdb": "8,0",
+    "rt": "84%",
+    "url": "https://www.filmweb.pl/film/Kill+Bill+2-2004-105575",
+    "yt": "NSRGx_58HRc",
+    "img": "posters/kill-bill-2.jpg"
+  },
+  {
+    "t": "Nocny kowboj",
+    "o": "Midnight Cowboy",
+    "g": "Dramat",
+    "y": "1969",
+    "l": "1 h 53 min",
+    "w": "Prime Video, od 9.12.2026",
+    "a": "Naiwny Teksańczyk przyjeżdża do Nowego Jorku, by zarabiać jako żigolak, i zaprzyjaźnia się z chorowitym ulicznym kombinatorem.",
+    "fw": "7,6",
+    "imdb": "7,8",
+    "rt": "89%",
+    "url": "https://www.filmweb.pl/film/Nocny+kowboj-1969-8182",
+    "yt": "o29GST0Lj28",
+    "img": "posters/nocny-kowboj.jpg"
+  },
+  {
+    "t": "Sokół z masłem orzechowym",
+    "o": "The Peanut Butter Falcon",
+    "g": "Dramat · przygodowy · komedia",
+    "y": "2019",
+    "l": "1 h 37 min",
+    "w": "Prime Video, od 8.12.2026",
+    "a": "Chłopak z zespołem Downa ucieka z ośrodka opieki, by zostać zapaśnikiem, i rusza w drogę z drobnym złodziejaszkiem uciekającym przed kłopotami.",
+    "fw": "7,2",
+    "imdb": "7,6",
+    "rt": "95%",
+    "url": "https://www.filmweb.pl/film/Sokół+z+masłem+orzechowym-2019-803764",
+    "yt": "bvtKjwI2pCg",
+    "img": "posters/sokol-z-maslem-orzechowym.jpg"
+  },
+  {
+    "t": "West Side Story",
+    "o": "West Side Story",
+    "g": "Musical · melodramat",
+    "y": "1961",
+    "l": "2 h 32 min",
+    "w": "Prime Video, od 8.12.2026",
+    "a": "Na ulicach Nowego Jorku miłość Tony'ego i Marii rodzi się w samym środku wojny dwóch rywalizujących gangów.",
+    "fw": "7,2",
+    "imdb": "7,6",
+    "rt": "92%",
+    "url": "https://www.filmweb.pl/film/West+Side+Story-1961-30726",
+    "yt": "HpKbrpPiExA",
+    "img": "posters/west-side-story.jpg"
+  },
+  {
+    "t": "Dźwięki muzyki",
+    "o": "The Sound of Music",
+    "g": "Musical · familijny",
+    "y": "1965",
+    "l": "2 h 54 min",
+    "w": "Disney+, od 7.12.2026",
+    "a": "Pełna energii nowicjuszka zostaje guwernantką siedmiorga dzieci surowego barona von Trappa i wnosi do jego domu muzykę.",
+    "fw": "7,9",
+    "imdb": "8,1",
+    "rt": "83%",
+    "url": "https://www.filmweb.pl/film/Dźwięki+muzyki-1965-31008",
+    "yt": "aMMgcAqOYbI",
+    "img": "posters/dzwieki-muzyki.jpg"
+  },
+  {
+    "t": "Shrek",
+    "o": "Shrek",
+    "g": "Animacja · familijny · komedia",
+    "y": "2001",
+    "l": "1 h 30 min",
+    "w": "Prime Video, od 3.12.2026",
+    "a": "Zrzędliwy ogr, by odzyskać spokój na swoim bagnie, wyrusza z gadatliwym Osłem uwolnić uwięzioną księżniczkę.",
+    "fw": "7,8",
+    "imdb": "7,9",
+    "rt": "89%",
+    "url": "https://www.filmweb.pl/film/Shrek-2001-9509",
+    "yt": "u1MotSJ-jYg",
+    "img": "posters/shrek.jpg"
+  },
+  {
+    "t": "Ptasznik z Alcatraz",
+    "o": "Birdman of Alcatraz",
+    "g": "Dramat · biograficzny",
+    "y": "1962",
+    "l": "2 h 23 min",
+    "w": "Prime Video, od 3.12.2026",
+    "a": "Skazany na dożywocie więzień Robert Stroud odkrywa w celi pasję do ptaków i staje się cenionym ornitologiem.",
+    "fw": "7,9",
+    "imdb": "7,8",
+    "rt": "88%",
+    "url": "https://www.filmweb.pl/film/Ptasznik+z+Alcatraz-1962-31121",
+    "yt": "8j-U4REl0yE",
+    "img": "posters/ptasznik-z-alcatraz.jpg"
+  },
+  {
+    "t": "Forrest Gump",
+    "o": "Forrest Gump",
+    "g": "Dramat · komedia",
+    "y": "1994",
+    "l": "2 h 22 min",
+    "w": "SkyShowtime, od 1.12.2026",
+    "a": "Prostoduszny Forrest przechodzi przez najważniejsze wydarzenia powojennej Ameryki, wciąż myśląc o ukochanej z dzieciństwa.",
+    "fw": "8,5",
+    "imdb": "8,8",
+    "rt": "75%",
+    "url": "https://www.filmweb.pl/film/Forrest+Gump-1994-998",
+    "yt": "bLvqoHBptjg",
+    "img": "posters/forrest-gump.jpg"
+  },
+  {
+    "t": "Tenet",
+    "o": "Tenet",
+    "g": "Sci-fi · thriller · akcja",
+    "y": "2020",
+    "l": "2 h 30 min",
+    "w": "HBO Max",
+    "a": "Tajny agent uzbrojony tylko w jedno słowo wkracza w świat szpiegostwa, w którym przedmioty i ludzie potrafią poruszać się wstecz w czasie.",
+    "fw": "6,6",
+    "imdb": "7,3",
+    "rt": "70%",
+    "url": "https://www.filmweb.pl/film/Tenet-2020-831653",
+    "yt": "uFnEso_e9T8",
+    "img": "posters/tenet.jpg",
+    "rec": {
+      "based_on": [
+        "Incepcja",
+        "Interstellar",
+        "Dunkierka",
+        "Mroczny Rycerz"
+      ],
+      "why": "Christopher Nolan, jego ulubiony reżyser: zagadka z odwróconym czasem i wielkie praktyczne efekty jak w Incepcji i Interstellar."
+    }
+  },
+  {
+    "t": "Łotr 1. Gwiezdne wojny – historie",
+    "o": "Rogue One: A Star Wars Story",
+    "g": "Sci-fi · przygodowy · wojenny",
+    "y": "2016",
+    "l": "2 h 13 min",
+    "w": "Disney+",
+    "a": "Córka twórcy Gwiazdy Śmierci dołącza do grupy rebeliantów, którzy próbują wykraść plany najgroźniejszej broni Imperium.",
+    "fw": "7,4",
+    "imdb": "7,8",
+    "rt": "84%",
+    "url": "https://www.filmweb.pl/film/Łotr+1.+Gwiezdne+wojny+-+historie-2016-712573",
+    "yt": "Od9Pc94O2Vo",
+    "img": "posters/lotr-1-gwiezdne-wojny-historie.jpg",
+    "rec": {
+      "based_on": [
+        "Diuna: Część druga",
+        "Avengers: Koniec gry",
+        "Dunkierka"
+      ],
+      "why": "Epickie sci-fi z wojennym klimatem i drużyną skazaną na misję – skala Diuny połączona z frontowym napięciem Dunkierki."
+    }
+  },
+  {
+    "t": "Thor: Ragnarok",
+    "o": "Thor: Ragnarok",
+    "g": "Fantasy · przygodowy · komedia",
+    "y": "2017",
+    "l": "2 h 10 min",
+    "w": "Disney+",
+    "a": "Uwięziony na odległej planecie Thor musi wygrać walkę na arenie i wrócić do Asgardu, zanim bogini śmierci Hela go zniszczy.",
+    "fw": "7,7",
+    "imdb": "7,9",
+    "rt": "93%",
+    "url": "https://www.filmweb.pl/film/Thor:+Ragnarok-2017-707970",
+    "yt": "dym9q89eSbw",
+    "img": "posters/thor-ragnarok.jpg",
+    "rec": {
+      "based_on": [
+        "Deadpool",
+        "Avengers: Koniec gry"
+      ],
+      "why": "Marvel w najbardziej komediowym wydaniu – humor i luz bliskie Deadpoolowi, a bohaterowie z uniwersum Avengers."
+    }
+  },
+  {
+    "t": "Green Book",
+    "o": "Green Book",
+    "g": "Dramat · komedia · biograficzny",
+    "y": "2018",
+    "l": "2 h 10 min",
+    "w": "HBO Max",
+    "a": "W latach 60. zadziorny bramkarz z Bronksu zostaje kierowcą wybitnego czarnoskórego pianisty podczas trasy koncertowej po amerykańskim Południu.",
+    "fw": "8,2",
+    "imdb": "8,2",
+    "rt": "77%",
+    "url": "https://www.filmweb.pl/film/Green+Book-2018-809630",
+    "yt": "NPynAeE5pUQ",
+    "img": "posters/green-book.jpg",
+    "rec": {
+      "based_on": [
+        "I Swear",
+        "Joker"
+      ],
+      "why": "Prawdziwa historia o pokonywaniu uprzedzeń, z ciepłym humorem i wielkimi rolami – w duchu wysoko ocenionego I Swear."
+    }
+  },
+  {
+    "t": "Jak zostać królem",
+    "o": "The King's Speech",
+    "g": "Dramat · biograficzny · historyczny",
+    "y": "2010",
+    "l": "1 h 58 min",
+    "w": "Prime Video",
+    "a": "Jąkający się książę Albert, przyszły król Jerzy VI, z pomocą nietypowego logopedy walczy o głos przed przemówieniem do narodu.",
+    "fw": "7,8",
+    "imdb": "8,0",
+    "rt": "94%",
+    "url": "https://www.filmweb.pl/film/Jak+zostać+królem-2010-539270",
+    "yt": "mMeIr7j7rCE",
+    "img": "posters/jak-zostac-krolem.jpg",
+    "rec": {
+      "based_on": [
+        "I Swear",
+        "Pianista"
+      ],
+      "why": "Biografia o zmaganiu z zaburzeniem mowy i stygmatyzacją, bardzo bliska tematem I Swear, w historycznych realiach jak Pianista."
+    }
+  },
+  {
+    "t": "Wojownik",
+    "o": "Warrior",
+    "g": "Dramat · sportowy",
+    "y": "2011",
+    "l": "2 h 20 min",
+    "w": "Prime Video",
+    "a": "Dwaj skłóceni bracia, były marine i nauczyciel fizyki, niezależnie zgłaszają się do wielkiego turnieju MMA i muszą zmierzyć się z przeszłością.",
+    "fw": "7,8",
+    "imdb": "8,1",
+    "rt": "84%",
+    "url": "https://www.filmweb.pl/film/Wojownik-2011-499338",
+    "yt": "V1FzGEC6ARE",
+    "img": "posters/wojownik.jpg",
+    "rec": {
+      "based_on": [
+        "I Swear",
+        "Joker",
+        "Podziemny krąg"
+      ],
+      "why": "Emocjonalny dramat o walce i rodzinie w klatce MMA – dla zawodnika BJJ, który kocha mocne kino w stylu Podziemnego kręgu i I Swear."
+    }
+  },
+  {
+    "t": "Miasto złodziei",
+    "o": "The Town",
+    "g": "Kryminał · dramat · thriller",
+    "y": "2010",
+    "l": "2 h 5 min",
+    "w": "HBO Max, Netflix",
+    "a": "Szef bostońskiej szajki napadającej na banki zakochuje się w kobiecie, którą jego ludzie wzięli jako zakładniczkę podczas skoku.",
+    "fw": "7,2",
+    "imdb": "7,5",
+    "rt": "92%",
+    "url": "https://www.filmweb.pl/film/Miasto+złodziei-2010-375721",
+    "yt": "zGCHwvqoWfc",
+    "img": "posters/miasto-zlodziei.jpg",
+    "rec": {
+      "based_on": [
+        "Batman",
+        "Siedem"
+      ],
+      "why": "Mroczny kryminał z napadami i ciężką atmosferą miasta – klimat noir jak w Batmanie i Siedem."
+    }
+  },
+  {
+    "t": "Ulepszenie",
+    "o": "Upgrade",
+    "g": "Sci-fi · akcja",
+    "y": "2018",
+    "l": "1 h 35 min",
+    "w": "SkyShowtime",
+    "a": "Sparaliżowany mężczyzna dostaje eksperymentalny implant ze sztuczną inteligencją, który pozwala mu znowu chodzić i ruszyć w pościg za zabójcami żony.",
+    "fw": "7,2",
+    "imdb": "7,5",
+    "rt": "88%",
+    "url": "https://www.filmweb.pl/film/Ulepszenie-2018-807157",
+    "yt": "36PDeN9NRZ0",
+    "img": "posters/ulepszenie.jpg",
+    "rec": {
+      "based_on": [
+        "Ex Machina",
+        "Matrix",
+        "John Wick"
+      ],
+      "why": "Niskobudżetowe sci-fi o sztucznej inteligencji z pomysłowymi scenami walki – miks Ex Machiny, Matrixa i Johna Wicka."
+    }
+  },
+  {
+    "t": "Jackie Brown",
+    "o": "Jackie Brown",
+    "g": "Kryminał · thriller",
+    "y": "1997",
+    "l": "2 h 34 min",
+    "w": "Prime Video",
+    "a": "Stewardesa złapana na przemycie pieniędzy rozgrywa agentów federalnych przeciwko handlarzowi bronią, dla którego pracowała.",
+    "fw": "7,4",
+    "imdb": "7,5",
+    "rt": "88%",
+    "url": "https://www.filmweb.pl/film/Jackie+Brown-1997-73",
+    "yt": "G7HkBDNZV7s",
+    "img": "posters/jackie-brown.jpg",
+    "rec": {
+      "based_on": [
+        "Django",
+        "Podziemny krąg"
+      ],
+      "why": "Quentin Tarantino, reżyser wysoko ocenionego Django: ostre dialogi, Samuel L. Jackson i kryminalna intryga w stylu lat 70."
+    }
+  },
+  {
+    "t": "Kung Fu Panda",
+    "o": "Kung Fu Panda",
+    "g": "Animacja · familijny · komedia",
+    "y": "2008",
+    "l": "1 h 32 min",
+    "w": "Prime Video, SkyShowtime",
+    "a": "Niezdarna panda Po, fan sztuk walki, zostaje niespodziewanie wybrana na legendarnego Smoczego Wojownika.",
+    "fw": "7,2",
+    "imdb": "7,6",
+    "rt": "87%",
+    "url": "https://www.filmweb.pl/film/Kung+Fu+Panda-2008-220402",
+    "yt": "fyVfc4TItV8",
+    "img": "posters/kung-fu-panda.jpg",
+    "rec": {
+      "based_on": [
+        "Dziki robot",
+        "W głowie się nie mieści",
+        "Klaus"
+      ],
+      "why": "Zabawna i wzruszająca animacja o nieoczywistym bohaterze, a do tego sztuki walki – jak ulubione Dziki robot i W głowie się nie mieści."
+    }
+  }
 ]
